@@ -1,0 +1,11 @@
+/*
+Theme Name: Derby Auctions
+Theme URI: https://derbyauctions.co.uk
+Author: Threeguru
+Description: Bespoke theme for Derby Auctions. Page sections are WPBakery elements (Derby Auctions tab in the element picker). Lots are a custom post type fed by the EIG import.
+Version: 0.4.0
+Requires at least: 6.4
+Requires PHP: 8.0
+Text Domain: derby-auctions
+*/
+/* Styles live in assets/css/main.css */

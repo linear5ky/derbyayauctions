@@ -1,0 +1,14 @@
+/* Text Block editor preview: brand fonts and text styles */
+body { font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 1.7; color: #3d4249; }
+h1, h2, h3, h4 { font-family: 'STIX Two Text', Georgia, serif; font-weight: 400; color: #15181d; line-height: 1.05; }
+h1 { font-size: 46px; } h2 { font-size: 40px; } h3 { font-size: 25px; }
+.da-eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: #7a6a52; }
+.da-eyebrow--grey { color: #5a5f66; } .da-eyebrow--sand { color: #b8a48a; }
+.da-t-hero { font-size: 60px; line-height: 0.95; }
+.da-t-label { font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+.da-t-number { font-family: 'STIX Two Text', serif; font-size: 48px; line-height: 1; color: #bcbec0; }
+.da-t-small { font-size: 11px; color: #5a5f66; }
+.da-t-sand { color: #7a6a52; }
+ul.da-ticks { list-style: none; padding-left: 0; }
+ul.da-ticks li { padding: 6px 0 6px 22px; border-bottom: 1px solid #e3ddd3; position: relative; }
+ul.da-ticks li::before { content: "✓"; position: absolute; left: 0; color: #7a6a52; }

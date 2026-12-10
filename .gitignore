@@ -1,0 +1,57 @@
+# WordPress - ignore core, configuration, examples, uploads and logs.
+# https://github.com/github/gitignore/blob/main/WordPress.gitignore
+
+# Core
+#
+# Note: if you want to stage/commit WP core files
+# you can delete this whole section/until Configuration.
+/wp-admin/
+/wp-content/index.php
+/wp-content/languages
+/wp-content/plugins/index.php
+/wp-content/themes/index.php
+/wp-includes/
+/index.php
+/license.txt
+/readme.html
+/wp-*.php
+/xmlrpc.php
+
+# Configuration
+wp-config.php
+
+# Uploads
+/wp-content/uploads/
+
+# Log files
+*.log
+
+# htaccess
+/.htaccess
+
+# Plugins — ignore every plugin directory.
+# To track one plugin, add a negation after the wildcard, for example:
+# !/wp-content/plugins/advanced-custom-fields/
+/wp-content/plugins/*
+
+# Themes — track only derby-auctions.
+/wp-content/themes/*
+!/wp-content/themes/derby-auctions/
+
+# Derby Auctions: secrets, dumps, caches, and theme build output
+/wp-content/sgs_encrypt_key.php
+/backup.sql
+/backup.tar
+/php_errorlog
+/Default.html
+*.sql
+*.tar
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/blogs.dir/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
