@@ -387,8 +387,9 @@ class DA_Apex27_Mapper {
 	 * @return array{0:?float,1:?float}
 	 */
 	private function coordinates( array $listing ): array {
-		$lat = $listing['latitude'] ?? ( $listing['lat'] ?? null );
-		$lng = $listing['longitude'] ?? ( $listing['lng'] ?? null );
+		$geo = ( isset( $listing['geolocation'] ) && is_array( $listing['geolocation'] ) ) ? $listing['geolocation'] : array();
+		$lat = $listing['latitude'] ?? ( $listing['lat'] ?? ( $geo['latitude'] ?? ( $geo['lat'] ?? null ) ) );
+		$lng = $listing['longitude'] ?? ( $listing['lng'] ?? ( $geo['longitude'] ?? ( $geo['lng'] ?? null ) ) );
 		if ( is_numeric( $lat ) && is_numeric( $lng ) && ! ( 0.0 === (float) $lat && 0.0 === (float) $lng ) ) {
 			return array( (float) $lat, (float) $lng );
 		}
